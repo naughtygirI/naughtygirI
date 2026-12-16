@@ -7,7 +7,7 @@
 
 ![](https://i.postimg.cc/GhKnj8Sx/ezgif-com-gif-maker-3.gif)
 
-  <img src="[![](https://i.postimg.cc/rpSJSWQ7/image.png)](https://rentry.org/biohazards)" alt="Centered image" width="400">
+  <img src="https://i.postimg.cc/rpSJSWQ7/image.png" alt="[](https://rentry.org/biohazards" width="400">
 
 [![](https://i.postimg.cc/rpSJSWQ7/image.png)](https://rentry.org/biohazards)
 <div align="center">
