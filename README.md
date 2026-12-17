@@ -11,10 +11,9 @@
 
  ![](https://komarev.com/ghpvc/?username=dexsnorthstar&label=biohazards%20&base=0&color=43322F&style=flat-square)
  
- **$\color{#8F665B}{\textsf{dick}}$**  $\color{#DDC6BE}{\textsf{oder}}$  $\color{#8F665B}{\textsf{socks}}$  $\color{#DDC6BE}{\textsf{۶ৎ}}$ $\color{#8F665B}{\textsf{he}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{hym}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{mutt}}$
-
-
-7teen 𓏵 it/eng/de
+ $\color{#8F665B}{\textsf{d͟i͟c͟k͟}}$  $\color{#DDC6BE}{\textsf{oder}}$  $\color{#8F665B}{\textsf{socks}}$  $\color{#DDC6BE}{\textsf{۶ৎ}}$ $\color{#8F665B}{\textsf{he}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{hym}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{mutt}}$
+ 
+ $\color{#4c3733}{7}\color{#dac2bb}{teen}$  $\color{#4c3733}{\textsf{𓏵}}$ $\color{#dac2bb}{\textsf{it}}$ $\color{#4c3733}{\textsf{/}}$ $\color{#dac2bb}{\textsf{eng}}$ $\color{#4c3733}{\textsf{/}}$ $\color{#dac2bb}{\textsf{de}}$
 
 hi you're cool. ok? ok.
 
