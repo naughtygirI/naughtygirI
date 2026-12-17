@@ -13,11 +13,11 @@
  
  $\color{#4c3733}{7}\color{#dac2bb}{teen}$  $\color{#4c3733}{\textsf{𓏵}}$ $\color{#dac2bb}{\textsf{it}}$ $\color{#4c3733}{\textsf{/}}$ $\color{#dac2bb}{\textsf{eng}}$ $\color{#4c3733}{\textsf{/}}$ $\color{#dac2bb}{\textsf{de}}$
 
-hi you're cool. ok? ok.
+$\color{#443431}{\textsf{hi you're cool. ok? ok.}}$
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31eosxmshwcnwm3wuy63s2ai63ai&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=FFFFFF&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
-s-ata  for  skintrades . . .
+$\color{#443431}{\textsf{s-ata  for  skintrades . . .}}$
   </tr>
 </table>
 
