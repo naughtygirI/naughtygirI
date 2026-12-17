@@ -7,7 +7,7 @@
 
 <table> <tr>  <td width="50%" valign="top">   <div align="center">
 
- ![](https://komarev.com/ghpvc/?username=dexsnorthstar&label=biohazards%20&base=0&color=43322F&style=flat-square)
+ ![](https://komarev.com/ghpvc/?username=naughtygirI&label=biohazards%20&base=0&color=43322F&style=flat-square)
  
  $\color{#8F665B}{\textsf{d͟i͟c͟k͟}}$  $\color{#DDC6BE}{\textsf{oder}}$  $\color{#8F665B}{\textsf{socks}}$  $\color{#DDC6BE}{\textsf{۶ৎ}}$ $\color{#8F665B}{\textsf{he}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{hym}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{mutt}}$
  
