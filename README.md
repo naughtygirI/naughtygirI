@@ -11,7 +11,7 @@
 
  ![](https://komarev.com/ghpvc/?username=dexsnorthstar&label=biohazards%20&base=0&color=43322F&style=flat-square)
  
- $\color{#8F665B}{\textsf{dick}}$  $\color{#DDC6BE}{\textsf{oder}}$  $\color{#8F665B}{\textsf{socks}}$  $\color{#DDC6BE}{\textsf{۶ৎ}}$ $\color{#8F665B}{\textsf{he}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{hym}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{mutt}}$
+ **$\color{#8F665B}{\textsf{dick}}$**  $\color{#DDC6BE}{\textsf{oder}}$  $\color{#8F665B}{\textsf{socks}}$  $\color{#DDC6BE}{\textsf{۶ৎ}}$ $\color{#8F665B}{\textsf{he}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{hym}}$ $\color{#DDC6BE}{\textsf{/}}$ $\color{#8F665B}{\textsf{mutt}}$
 
 
 7teen 𓏵 it/eng/de
